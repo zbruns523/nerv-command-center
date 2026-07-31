@@ -63,12 +63,12 @@ const securityHeaders = [
     value: "same-origin",
   },
   {
-    key: "Cross-Origin-Embedder-Policy",
-    value: "credentialless",
-  },
-  {
     key: "Origin-Agent-Cluster",
     value: "?1",
+  },
+  {
+    key: "Cross-Origin-Embedder-Policy",
+    value: "credentialless",
   },
   ...(!isDev
     ? [
